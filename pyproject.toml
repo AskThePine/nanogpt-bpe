@@ -1,0 +1,20 @@
+[project]
+name = "nanogpt-bpe"
+version = "0.1.0"
+description = "A from-scratch GPT-2 implementation for training and text generation."
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "regex",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+full = [
+    "datasets",        # download_dataset.py
+    "transformers",    # gpt2.py 的 from_pretrained()
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

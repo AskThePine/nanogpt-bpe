@@ -1,0 +1,11 @@
+*__pycache__/
+*.pyc
+*.egg-info/
+
+.vscode
+.claude
+
+data/
+docs/
+artifacts/
+experiments/
